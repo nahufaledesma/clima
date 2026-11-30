@@ -162,3 +162,6 @@ footer {
 footer a {
   color: var(--acento);
 }
+#pronostico li span:nth-child(2) {
+  margin: 0 1rem;
+}
