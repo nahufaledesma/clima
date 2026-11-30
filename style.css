@@ -1,0 +1,164 @@
+:root {
+  --fondo: #0f172a;
+  --tarjeta: #1e293b;
+  --texto: #e2e8f0;
+  --texto-suave: #94a3b8;
+  --acento: #a78bfa;
+  --error: #f87171;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.app {
+  width: 100%;
+  max-width: 480px;
+  background: var(--tarjeta);
+  border-radius: 16px;
+  padding: 2rem;
+  align-self: flex-start;
+}
+
+h1 {
+  text-align: center;
+  color: var(--acento);
+  margin-bottom: 1.5rem;
+}
+
+#form-ciudad {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#input-ciudad {
+  flex: 1;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--texto-suave);
+  background: var(--fondo);
+  color: var(--texto);
+  font-size: 1rem;
+}
+
+#input-ciudad:focus {
+  outline: 2px solid var(--acento);
+}
+
+#form-ciudad button {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--acento);
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#form-ciudad button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+#estado {
+  min-height: 1.5rem;
+  margin: 1rem 0;
+  text-align: center;
+  color: var(--texto-suave);
+}
+
+#estado.error {
+  color: var(--error);
+}
+
+#resultado {
+  text-align: center;
+}
+
+#ciudad {
+  font-size: 1.4rem;
+}
+
+.icono {
+  font-size: 4rem;
+  line-height: 1.2;
+}
+
+.temperatura {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.descripcion {
+  color: var(--texto-suave);
+  margin-bottom: 1.2rem;
+}
+
+.detalles {
+  display: flex;
+  justify-content: space-around;
+  gap: 0.5rem;
+  background: var(--fondo);
+  border-radius: 12px;
+  padding: 0.8rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+.detalles strong {
+  display: block;
+  color: var(--texto);
+  font-size: 1.05rem;
+}
+
+h3 {
+  text-align: left;
+  margin-bottom: 0.5rem;
+  color: var(--acento);
+}
+
+#pronostico {
+  list-style: none;
+}
+
+#pronostico li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--fondo);
+}
+
+#pronostico .dia {
+  flex: 1;
+  text-align: left;
+  text-transform: capitalize;
+}
+
+#pronostico .temps {
+  color: var(--texto-suave);
+}
+
+footer {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+}
+
+footer a {
+  color: var(--acento);
+}

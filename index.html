@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App del clima</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>App del clima</h1>
+
+    <form id="form-ciudad">
+      <input
+        type="text"
+        id="input-ciudad"
+        placeholder="Buscá una ciudad (ej: Córdoba)"
+        autocomplete="off"
+        required
+      >
+      <button type="submit">Buscar</button>
+    </form>
+
+    <p id="estado" role="status"></p>
+
+    <section id="resultado" hidden>
+      <h2 id="ciudad"></h2>
+      <p id="icono" class="icono"></p>
+      <p id="temperatura" class="temperatura"></p>
+      <p id="descripcion" class="descripcion"></p>
+
+      <div class="detalles">
+        <p>Sensación <strong id="sensacion"></strong></p>
+        <p>Humedad <strong id="humedad"></strong></p>
+        <p>Viento <strong id="viento"></strong></p>
+      </div>
+
+      <h3>Próximos días</h3>
+      <ul id="pronostico"></ul>
+    </section>
+
+    <footer>Datos de <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
